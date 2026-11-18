@@ -49,14 +49,15 @@ For a top-level command to stay app-gated, `createHyperSubLayers()` in `utils.ts
 
 | Key | App | Key | App |
 | --- | --- | --- | --- |
-| `a` | Android Studio | `n` | Notion |
-| `b` | O**b**sidian | `p` | Postman |
-| `c` | Claude | `s` | Simulator |
-| `f` | Finder | `t` | Microsoft Teams |
-| `g` | Google Chrome | `v` | Visual Studio Code |
+| `a` | Android Studio | `m` | Microsoft Outlook |
+| `b` | O**b**sidian | `n` | Notion |
+| `c` | Claude | `p` | Postman |
+| `f` | Finder | `s` | Simulator |
+| `g` | Google Chrome | `t` | Microsoft Teams |
+| `h` | Herdr | `v` | Visual Studio Code |
 | `i` | iTerm2 | `w` | WhatsApp |
 | `k` | TickTick | `x` | Xcode (window picker) |
-| `l` | WalletApp | `m` | Microsoft Outlook |
+| `l` | WalletApp | | |
 
 `x` goes through `appWithPicker()` in `utils.ts`, which runs `scripts/pick_window.applescript` so you can choose between multiple open Xcode windows instead of just focusing the app. The script is app-agnostic — it takes the app name as its only argument:
 

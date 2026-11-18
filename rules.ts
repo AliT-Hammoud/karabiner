@@ -147,6 +147,7 @@ const rules: KarabinerRules[] = [
       c: app("Claude"),
       f: app("Finder"),
       g: app("Google Chrome"),
+      h: app("Herdr"),
       i: app("iTerm-2"),
       k: app("TickTick"),
       l: app("WalletApp"),
