@@ -23,7 +23,7 @@ You probably don't want to use my exact configuration, as it's optimized for my 
 2. open the repo for the `karabiner`
 3. builds the `karabiner.json` from the `rules.ts`.
 4. run `yarn build:deploy` to build `karabiner.json` from `rules.ts` and copy it directly into `~/.config/karabiner/` (or run `yarn deploy` to only copy an already-built `karabiner.json`)
-5. [Restart karabiner_console_user_server](https://karabiner-elements.pqrs.org/docs/manual/misc/configuration-file-path/) with `` launchctl kickstart -k gui/$(id -u)/org.pqrs.service.agent.karabiner_console_user_server ``
+5. Karabiner reloads `karabiner.json` automatically when it changes. If a change isn't picked up, [restart Karabiner-Console-User-Server](https://karabiner-elements.pqrs.org/docs/manual/misc/configuration-file-path/) with `` launchctl kickstart -k gui/$(id -u)/org.pqrs.service.agent.Karabiner-Console-User-Server ``
 
 ## Keybindings
 
