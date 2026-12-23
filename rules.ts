@@ -154,7 +154,7 @@ const rules: KarabinerRules[] = [
       m: app("Microsoft Outlook"),
       n: app("Notion"),
       p: app("Postman"),
-      s: app("Simulator"),
+      s: app("DeviceHub"),
       t: app("Microsoft Teams"),
       v: app("Visual Studio Code"),
       w: app("Whatsapp"),

@@ -52,7 +52,7 @@ For a top-level command to stay app-gated, `createHyperSubLayers()` in `utils.ts
 | `a` | Android Studio | `m` | Microsoft Outlook |
 | `b` | O**b**sidian | `n` | Notion |
 | `c` | Claude | `p` | Postman |
-| `f` | Finder | `s` | Simulator |
+| `f` | Finder | `s` | Device Hub |
 | `g` | Google Chrome | `t` | Microsoft Teams |
 | `h` | Herdr | `v` | Visual Studio Code |
 | `i` | iTerm2 | `w` | WhatsApp |
